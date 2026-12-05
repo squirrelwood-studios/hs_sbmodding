@@ -29,7 +29,3 @@ Understand vanilla Mackerel (and related) ships well enough to assemble custom c
 ## Status snapshot (2026-09-27)
 
 Asset dumps, blueprint name catalog, and ILSpy type mapping of `BBI.Unity.Game` are done. Runtime stack is installed. Next useful work is field-level notes on the four key blueprint assets + live inspection in Free Play.
-
-## Provenance
-
-Imported from [squirelworks/hs_sbmodding](https://github.com/squirelworks/hs_sbmodding) at 08b8e2d23972e133310d8a1dce17239aba211062 on 2026-12-05. Earlier history lives in the original repository.
